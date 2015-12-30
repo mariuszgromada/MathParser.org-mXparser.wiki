@@ -1,4 +1,4 @@
-## Supported Calculus Operators
+## Built-in Calculus Operators
 |Category|Key word|Description|Eample|
 |---|---|---|---|
 |Calculus Operator| int |Definite integral operator|int(sin(x), x, 0, pi/2)|
