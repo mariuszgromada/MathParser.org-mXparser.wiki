@@ -1,0 +1,21 @@
+## Supported  Binary Functions
+|Category|Key word|Description|Eample|
+|---|---|---|---|
+|Function (binary)| log |Logarithm function|log(a,b)|
+|Function (binary)| mod |Modulo function|mod(a.b)|
+|Function (binary)| C |Binomial coefficient function|C(n,k)|
+|Function (binary)| Bern |Bernoulli numbers|Bern(m,n)|
+|Function (binary)| Stirl1 |Stirling numbers of the first kind|Stirl1(n,k)|
+|Function (binary)| Stirl2 |Stirling numbers of the second kind|Stirl2(n,k)|
+|Function (binary)| Worp |Worpitzky number|Worp(n,k)|
+|Function (binary)| Euler |Euler number|Euler(n,k)|
+|Function (binary)| KDelta |Kronecker delta|KDelta(i,j)|
+|Function (binary)| EulerPol |EulerPol|EulerPol(m,x)|
+|Function (binary)| Harm |Harmonic number|Harm(x, n)|
+|Function (binary)| if |If function ( if(con, if_true, if_false) )|if(a>4, 2, sin(x))|
+|Function (binary)| chi |Characteristic function for x in (a,b)|chi(x, a, b)|
+|Function (binary)| CHi |Characteristic function for x in [a,b]|CHi(x, a, b)|
+|Function (binary)| Chi |Characteristic function for x in [a,b)|Chi(x, a, b)|
+|Function (binary)| cHi |Characteristic function for x in (a,b]|cHi(x, a, b)|
+
+as of 2015-12-30
