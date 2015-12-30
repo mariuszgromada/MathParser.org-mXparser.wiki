@@ -1,4 +1,4 @@
-## Supported Operators
+## Built-in Operators
 |Category|Key word|Description|Eample|
 |---|---|---|---|
 |Operator|+|Addition|a+b|
