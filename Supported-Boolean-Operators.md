@@ -1,4 +1,4 @@
-## Supported Boolean Operators
+## Built-in Boolean Operators
 |Category|Key word|Description|Eample|
 |---|---|---|---|
 |Bollean Operator| & |Logical conjunction (AND)|a&b|
