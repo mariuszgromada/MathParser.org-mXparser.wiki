@@ -1,4 +1,4 @@
-## Supported Binary Relations
+## Built-in Binary Relations
 |Category|Key word|Description|Eample|
 |---|---|---|---|
 |Binary Relation| = |Equality|a=b|
