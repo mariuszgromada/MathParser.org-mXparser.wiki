@@ -1,4 +1,4 @@
-## Supported Constants
+## Built-in Constants
 |Category|Key word|Description|Eample|
 |---|---|---|---|
 |Constant| pi |Pi, Archimedes' constant or Ludolph's number|pi*2+10|
