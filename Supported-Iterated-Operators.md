@@ -1,4 +1,4 @@
-## Supported Iterated Operators
+## Built-in Iterated Operators
 |Category|Key word|Description|Eample|
 |---|---|---|---|
 |Iterated Operator| sum |Summation operator (SIGMA)|sum(i, 1, 10, 2\*i^2)|
