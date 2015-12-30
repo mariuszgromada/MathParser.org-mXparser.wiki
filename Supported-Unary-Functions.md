@@ -1,4 +1,4 @@
-## Supported  Unary Functions
+## Built-in Unary Functions
 |Category|Key word|Description|Eample|
 |---|---|---|---|
 |Function (unary)| sin |Trigonometric sine function|sin(x)|
