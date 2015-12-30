@@ -1,4 +1,4 @@
-## Supported  Binary Functions
+## Built-in Binary Functions
 |Category|Key word|Description|Eample|
 |---|---|---|---|
 |Function (binary)| log |Logarithm function|log(a,b)|
