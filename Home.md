@@ -116,4 +116,6 @@
     mXparser.consolePrintln(e.getErrorMessage());
 
 
-## Best regards - Mariusz Gromada
+# Enjoy :-)
+
+### Best regards - Mariusz Gromada
