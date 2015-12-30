@@ -81,5 +81,6 @@
 |Function (unary)| Bell |Bell number|Bell(n)|
 |Function (unary)| Luc |Lucas number|Luc(n)|
 |Function (unary)| Fib |Fionacci number|Fib(n)|
+|Function (unary)| harm |Harmonic number|harm(x)|
 
 as of 2015-12-30
