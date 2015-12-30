@@ -1,4 +1,4 @@
-## Supported Parser Symbols
+## Reserved Parser Symbols
 |Category|Key word|Description|Eample|
 |---|---|---|---|
 |Parser Symbol| ( |Left parentheses|(2+3)*4|
