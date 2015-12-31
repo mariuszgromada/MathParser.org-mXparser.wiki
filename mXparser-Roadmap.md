@@ -1,8 +1,11 @@
 # MathParser.org - mXparser roadmap
 
-1. Introducing recursive counter when performing recursion on user defined functions. Currently number of recursion steps is limited by the available stack size. Recursive counter implementation will require passing through internal methods some object holding counter increased every time when recursion step was made. Additionally there should be default parameter, and the method to change the default value.
-2. Testing and releasing the library for the Android Dalvik
-3. Introducing new form of the der(f(x), x) operator - new form der(f(x), x, x0). Currently to get the derivative at some point you need to set the value of the argument x.
-4. Introducing new multiplication operator, currently multiplication is done through '*', planned functionality assumes for the known tokens 'a', 'b', 'c' the string 'abc' will be interpreted as 'a*b*c'.
+1. Introducing **recursive counter** when performing recursion on user defined functions. Currently number of recursion steps is limited by the available stack size. Recursive counter implementation will require passing through internal methods some object holding counter increased every time when recursion step was made. Additionally there should be default parameter, and the method to change the default value.
+2. Testing and releasing the **library for the Android Dalvik**
+3. Introducing **new form of the der(f(x), x)** operator - new form **der(f(x), x, x0)**. Currently to get the derivative at some point you need to set the value of the argument x.
+4. Introducing **new multiplication operator**, currently multiplication is done through '*', planned functionality assumes for the known tokens 'a', 'b', 'c' the string 'abc' will be interpreted as 'a*b*c'.
+
+##### Best regards
+##### Mariusz Gromada
 
 
