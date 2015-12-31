@@ -1,2 +1,2 @@
-mXparser - Math Parser Java C# Library - a flexible mathematical expressions parser for JAVA and C# .NET - Provided by Mariusz Gromada, for more information please visit:
+mXparser - Math Parser Java C# .NET (CLS) Library - a super easy, rich and flexible mathematical expressions parser for JAVA and C# .NET - Provided by Mariusz Gromada, for more information please visit:
 [MathParser.org](http://mathparser.org/), [MathSpace.pl](http://mathspace.pl/), [mXparser on GitHub pages](http://github.com/mariuszgromada/mXparser/), [mXparser on SourceForge](http://mxparser.sourceforge.net/).
