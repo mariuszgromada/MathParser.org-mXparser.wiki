@@ -41,7 +41,7 @@ Sample code:
 * F#
 
 ### Other changes
-* New extend list of regression tests (to cover new methods, constructors, etc...)
+* New extended list of regression tests (to cover new methods, constructors, etc...)
 * Source code converted from cp150 to UTF-8
 * Source code reorganization (some part of package level code of the Expression class was moved to the mXparser class)
 * Some bugs fixed (for sure there are others)
