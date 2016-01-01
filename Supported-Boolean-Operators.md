@@ -19,6 +19,6 @@
 |Bollean Operator| -/> |Material nonimplication (NIMP)|a-/>b|
 |Bollean Operator| </- |Converse nonimplication (CNIMP)|a</-b|
 |Bollean Operator| <-> |Logical biconditional (EQV)|a<->b|
-|Bollean Operator| ~ |Negation|a~b|
+|Bollean Operator| ~ |Negation|~a|
 
 as of 2015-12-30
