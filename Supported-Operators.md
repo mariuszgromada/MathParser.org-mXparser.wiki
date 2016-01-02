@@ -1,5 +1,5 @@
 ## Built-in Operators
-|Category|Key word|Description|Eample|
+|Category|Key word|Description|Example|
 |---|---|---|---|
 |Operator|+|Addition|a+b|
 |Operator|-|Subtraction|a-b|
