@@ -1,3 +1,5 @@
+![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-java-csharp.jpg)
+
 ## v.2.1.0 (2016-01-02):
 
 ### New static methods in class mXparser
