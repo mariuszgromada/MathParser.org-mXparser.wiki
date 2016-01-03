@@ -1,3 +1,4 @@
+![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-java-csharp.jpg)
 ## Supported Special Functions
 |Category|Key word|Description|Eample|
 |---|---|---|---|
