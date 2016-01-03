@@ -1,3 +1,4 @@
+![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-java-csharp.jpg)
 ## Built-in Calculus Operators
 |Category|Key word|Description|Eample|
 |---|---|---|---|
