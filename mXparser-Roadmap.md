@@ -1,3 +1,4 @@
+![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-java-csharp.jpg)
 # MathParser.org - mXparser roadmap
 
 1. Introducing **recursive counter** when performing recursion on user defined functions. Currently number of recursion steps is limited by the available stack size. Recursive counter implementation will require passing through internal methods some object holding counter increased every time when recursion step was made. Additionally there should be default parameter, and the method to change the default value.
