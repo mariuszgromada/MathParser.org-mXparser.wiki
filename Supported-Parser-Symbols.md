@@ -1,5 +1,6 @@
+![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-java-csharp.jpg)
 ## Reserved Parser Symbols
-|Category|Key word|Description|Eample|
+|Category|Key word|Description|Example|
 |---|---|---|---|
 |Parser Symbol| ( |Left parentheses|(2+3)*4|
 |Parser Symbol| ) |Right parentheses|(2+3)*4|
