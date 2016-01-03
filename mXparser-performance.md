@@ -1,3 +1,4 @@
+![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-java-csharp.jpg)
 ### mXparser performance tests and comparison between JAVA and .NET
 
 * Windows 10 64 bit
