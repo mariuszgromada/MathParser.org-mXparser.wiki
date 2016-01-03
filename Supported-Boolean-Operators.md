@@ -1,5 +1,6 @@
+![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-java-csharp.jpg)
 ## Built-in Boolean Operators
-|Category|Key word|Description|Eample|
+|Category|Key word|Description|Example|
 |---|---|---|---|
 |Bollean Operator| & |Logical conjunction (AND)|a&b|
 |Bollean Operator| && |Logical conjunction (AND)|a&&b|
