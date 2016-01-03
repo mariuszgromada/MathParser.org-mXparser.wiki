@@ -1,5 +1,6 @@
+![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-java-csharp.jpg)
 ## Built-in Unary Functions
-|Category|Key word|Description|Eample|
+|Category|Key word|Description|Example|
 |---|---|---|---|
 |Function (unary)| sin |Trigonometric sine function|sin(x)|
 |Function (unary)| cos |Trigonometric cosine function|cos(x)|
