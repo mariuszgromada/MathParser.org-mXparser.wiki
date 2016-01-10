@@ -1,5 +1,36 @@
 ![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-java-csharp.jpg)
 
+## v.2.2.0 (2016-01-10): Android is coming!
+
+### mxparser_jdk1.7.jar - tested with Android !!!
+* all regression tests passed :-)
+		
+### New public methods in the mXparser class
+* static String getConsoleOutput() - returns as string output produced by mXparser.consolePrin/ln() methods. Using this method you can capture the output to the string variable.
+* static void resetConsoleOutput() - resets the string representing console output
+* Added CONSOLE/PREFIX & CONSOLE_OUTPUT_STRING/PREFIX + configuration
+		
+### Method modified in mXparser class
+* consolePrintln()
+* consolePrintln(Object o)
+* consolePrint(Object o)
+* Above methods are outputting also to string representing console output.
+		
+### New RunTest method in regressiontesting, method executes specified scenario according to below params:
+* reg - Expression regression tests
+* api - mXparser API regression tests
+* syn - Syntax checking regression tests
+* perf - Performance tests
+		
+### Code clean-up
+* blank lines
+* trailing white spaces
+* src folders structure for c-sharp is now the same as in java
+
+# v.2.1.1-1 (2016-01-07): 
+- Binaries for java: 1.5, 1.6, 1.7, 1.8
+- Binaries for .NET: 2.0, 3.0, 3.5, 4.0, 4.5, 4.6
+
 ## v.2.1.0 (2016-01-02):
 
 ### New static methods in class mXparser
