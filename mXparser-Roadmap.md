@@ -9,6 +9,8 @@
 2. Testing and releasing the **library for the Android Dalvik**
 3. Introducing **new form of the der(f(x), x)** operator - new form **der(f(x), x, x0)**. Currently to get the derivative at some point you need to set the value of the argument x.
 4. Introducing **new multiplication operator**, currently multiplication is done through '*', planned functionality assumes for the known tokens 'a', 'b', 'c' the string 'abc' will be interpreted as 'a*b*c'.
+5. Adding new functions: sgn, isPrime, isEven, isOdd, round, rand,...
+6. Changing '%' - currently it is modulo operator, but will be changed to percentages.
 
 ##### Best regards
 ##### Mariusz Gromada
