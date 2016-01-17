@@ -47,5 +47,7 @@
 |Constant| [P2] |Parabolic constant|2*[P2]|
 |Constant| [O] |Omega constant|[O]/3|
 |Constant| [M] |MRB constant|[M]-2|
+|Constant| [li2] |li(2) - logarithmic integral function at x=2|[li2]+2|
+|Constant| [G] |Gompertz constant|[G]/2|
 
-as of 2015-12-30
+as of 2016-01-17
