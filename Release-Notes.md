@@ -1,10 +1,32 @@
-<script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','//www.google-analytics.com/analytics.js','ga');ga('create','UA-69006770-5','auto');ga('send','pageview');</script>
-<script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','//www.google-analytics.com/analytics.js','ga');ga('create','UA-69006770-6','auto');ga('send','pageview');</script>
-<script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','//www.google-analytics.com/analytics.js','ga');ga('create','UA-69006770-7','auto');ga('send','pageview');</script>
-<script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','//www.google-analytics.com/analytics.js','ga');ga('create','UA-69006770-8','auto');ga('send','pageview');</script>
 ![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-java-csharp.jpg)
 
-## v.2.2.0 (2016-01-10): Android is coming!
+# v.2.3.0 (2016-01-17): Prime numbers supported! Multithreading performance tests! New functions: Exponential/Offset/Logarithmic integral!
+
+### Prime numbers supported:
+- new class **PrimesCache** in mathcollection
+- MathFunctions extended with **prime tests**
+- **ispr(n)** - **Prime test** function supported in expressions
+- **Pi(n)** - **Prime Counting** function supported in expressions
+- mXparser.initPrimesCache() methods (and others) to **initialize prime numbers cache**
+		
+### Some special functions supported
+- **Ei(x)** - **Exponential integral** function supported in expressions
+- **li(x)** - **Logarithmic integral** function supported in expressions
+- **Li(x)** - **Offset logarithmic integral** function supported in expressions
+
+### New constants
+- **[G]** - **Gompertz Constant** OEIS A073003 supported in expressions
+- **[li2]** - **li(2)** A069284 - supported in expressions
+
+### Multithreading performance tests
+- **Default number of cores** taken from the environment
+- Possibility to **change number of default threads**:
+- PerformanceTests.start(int threadsNum)
+- mXparser.setThreadsNumber(int threadsNumber) 
+			
+### New regression tests to cover new functionalities
+
+# v.2.2.0 (2016-01-10): Android is coming!
 
 ### mxparser_jdk1.7.jar - tested with Android !!!
 * all regression tests passed :-)
@@ -35,7 +57,7 @@
 - Binaries for java: 1.5, 1.6, 1.7, 1.8
 - Binaries for .NET: 2.0, 3.0, 3.5, 4.0, 4.5, 4.6
 
-## v.2.1.0 (2016-01-02):
+# v.2.1.0 (2016-01-02):
 
 ### New static methods in class mXparser
 * mXparser.numberToHexString(number) + overloads: int, long, double
@@ -50,7 +72,7 @@
 * C++/CLI (project done in Visual Studio 2015)
 * F# (project done in Visual Studio 2015)
 
-## v.2.0.0 (2015-12-31):
+# v.2.0.0 (2015-12-31):
 Major update of the library providing more intuitive and much simpler to use API, no changes to the MathCollection.
 
 ### Methods removed: setRecursiveMode(), disableRecursiveMode()
@@ -98,15 +120,15 @@ Sample code:
 * Source code reorganization (some part of package level code of the Expression class was moved to the mXparser class)
 * Some bugs fixed (for sure there are others)
 
-## v.1.0.3 (2015-12-15):
+# v.1.0.3 (2015-12-15):
 * Fixed bug during indirect recursion (infinite loops while syntax checking)
 Some minor modification of code making it more portable across platforms
 
-## v.1.0.2 (2015-12-06):
+# v.1.0.2 (2015-12-06):
 * Fixed bug in user defined function related to RecursiveArguments
 
-## v.1.0.1 (2010-04-17):
+# v.1.0.1 (2010-04-17):
 * Fixed BAG BIG Problem with evaluation without parenthesis - ID: 2985722http://sourceforge.net/tracker/index.php?func=detail&aid=2985722&group_id=300839&atid=1268726
 
-## v.1.0.0 (2010-02-01): 
+# v.1.0.0 (2010-02-01): 
 * Initial release
