@@ -83,5 +83,10 @@
 |Function (unary)| Luc |Lucas number|Luc(n)|
 |Function (unary)| Fib |Fionacci number|Fib(n)|
 |Function (unary)| harm |Harmonic number|harm(x)|
+|Function (unary)| ispr | Prime number test | ispr(n) | 
+|Function (unary)| Pi | Prime-counting function | Pi(x) | 
+|Function (unary)| Ei | Exponential integral function | Ei(x) | 
+|Function (unary)| li | Logarithmic integral function | li(x) |
+|Function (unary)| Li | Offset logarithmic integral function | Li(x) |
 
-as of 2015-12-30
+as of 2016-01-17
