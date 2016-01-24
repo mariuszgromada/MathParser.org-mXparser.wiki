@@ -9,7 +9,7 @@
 * MONO version - 4.2.1
 * Threads number - 2
 
-| Id | Oper / Task | Iter [#] | JAVA - Iter / sec  | .NET - Iter / sec - .NET | MONO - Iter / sec - .NET | Test descr |
+| Id | Oper / Task | Iter [#] | JAVA - Iter / sec  | .NET - Iter / sec | MONO - Iter / sec | Test descr |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | 0 |  2+3 | 20 m | 8.5 m/s | 5.1 m/s | 2.4 m/s |  Simple calculations - addition. Expression created once. Iteration: repeatedly recalculated same expression. |
 | 1 |  2*3 | 20 m | 9.5 m/s | 5.0 m/s | 2.4 m/s |  Simple calculations - multiplication. Expression created once. Iteration: repeatedly recalculated same expression. |
