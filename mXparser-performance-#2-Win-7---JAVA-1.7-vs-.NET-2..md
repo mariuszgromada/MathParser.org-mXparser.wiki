@@ -1,7 +1,7 @@
 ![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-high-speed.jpg)
 ### mXparser performance tests - Windows 7 - JAVA 1.7 vs .NET 2.0
 
-* Windows 7 32 bit
+* Windows 7 32 bit (laptop)
 * Intel (R) Core(TM) i5-4300 CPU @1.90 GHz 2.50 GHz 
 * 4GB RAM
 * Java version - JDK 1.7.0_45
