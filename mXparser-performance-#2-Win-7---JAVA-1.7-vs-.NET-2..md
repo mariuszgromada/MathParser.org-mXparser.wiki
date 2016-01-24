@@ -8,7 +8,7 @@
 * .NET version - CLR 2.0.50727
 * Threads number: 4
 
-| Id | Oper / Task | Iter [#] | JAVA - Iter / sec  | .NET - Iter / sec - .NET | JAVA / .NET [x] | Test descr |
+| Id | Oper / Task | Iter [#] | JAVA - Iter / sec  | .NET - Iter / sec | JAVA / .NET [x] | Test descr |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | 0 |  2+3 | 20 m | 4.4 m/s | 4.0 m/s | 1.1 x |  Simple calculations - addition. Expression created once. Iteration: repeatedly recalculated same expression. |
 | 1 |  2*3 | 20 m | 4.5 m/s | 3.9 m/s | 1.2 x |  Simple calculations - multiplication. Expression created once. Iteration: repeatedly recalculated same expression. |
