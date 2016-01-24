@@ -7,7 +7,7 @@
 * Java version - 1.8.0
 * MONO version - 3.2.8
 
-| Id | Oper / Task | Iter [#] | JAVA - Iter / sec  | MONO - Iter / sec - .NET | JAVA / MONO [x] | Test descr |
+| Id | Oper / Task | Iter [#] | JAVA - Iter / sec  | MONO - Iter / sec | JAVA / MONO [x] | Test descr |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | 0 |  2+3 | 20 m | 111 th/s | 296 th/s | 0.4 x |  Simple calculations - addition. Expression created once. Iteration: repeatedly recalculated same expression. |
 | 1 |  2*3 | 20 m | 110 th/s | 334 th/s | 0.3 x |  Simple calculations - multiplication. Expression created once. Iteration: repeatedly recalculated same expression. |
