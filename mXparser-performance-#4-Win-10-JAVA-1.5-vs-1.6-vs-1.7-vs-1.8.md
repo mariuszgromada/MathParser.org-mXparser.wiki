@@ -1,5 +1,5 @@
 ![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-high-speed.jpg)
-### mXparser performance tests - different JDK versions (1.5 vs 1.6 vs 1.7 vs 1.8)
+### mXparser performance tests - Windows 10 - JDK 1.5 vs 1.6 vs 1.7 vs 1.8
 * Windows 10 64 bit (PC)
 * Pentium (R) Dual-Core E5300 2.6 Ghz - OC to 3.5 GHz
 * 4GB RAM DDR2
