@@ -1,7 +1,7 @@
 ![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-high-speed.jpg)
 ### mXparser performance tests and comparison between JAVA and .NET
 
-* Windows 10 64 bit
+* Windows 10 64 bit (PC)
 * Pentium (R) Dual-Core E5300 2.6 Ghz - OC to 3.5 GHz
 * 4GB RAM DDR2
 * Java version - 1.8.0_66
