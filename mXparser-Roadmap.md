@@ -6,6 +6,25 @@
 7. New iterated operators: avg(i, n1, n2, f(i) ), med(i, n1, n2, f(i) ), var(i, n1, n2, f(i) ), std(i, n1, n2, f(i) )
 8. New functions: Sum(a1, a2, ,...), Prod(a1, a2, ,...), Avg(a1, a2, ,...), Med(a1, a2, ,...), Var(a1, a2, ,...), Std(a1, a2, ,...)
 
+- sum, Sum
+- prod, Prod
+- avg, Avg
+- med, Med
+- var, Var
+- std, Std
+- q1, Q1
+- q2, Q2
+- q3, Q3
+- iqr, IQR
+- qnt, Qnt
+- ex, Ex
+- ciwil,
+- rnor, runi, rbin, rpoi, rexp...
+- pnor, puni, pbin, ppoi, pexp...
+- cnor, cuni, cbin, cpoi, cexp...
+
+
+
 ##### Best regards
 ##### Mariusz Gromada
 
