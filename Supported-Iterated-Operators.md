@@ -1,12 +1,12 @@
-<script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','//www.google-analytics.com/analytics.js','ga');ga('create','UA-69006770-5','auto');ga('send','pageview');</script>
-<script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','//www.google-analytics.com/analytics.js','ga');ga('create','UA-69006770-6','auto');ga('send','pageview');</script>
-<script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','//www.google-analytics.com/analytics.js','ga');ga('create','UA-69006770-7','auto');ga('send','pageview');</script>
-<script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','//www.google-analytics.com/analytics.js','ga');ga('create','UA-69006770-8','auto');ga('send','pageview');</script>
 ![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-java-csharp.jpg)
 ## Built-in Iterated Operators
 |Category|Key word|Description|Example|
 |---|---|---|---|
 |Iterated Operator| sum |Summation operator (SIGMA)|sum(i, 1, 10, 2\*i^2)|
 |Iterated Operator| prod |Product operator (PI)|prod(i, 1, 10, 2\*i^2)|
-
-as of 2015-12-30
+|Iterated Operator| mini |Minimum from sample function values|mini(i, 1, 10, 2\*i^2)|
+|Iterated Operator| maxi |Maximum from sample function values|maxi(i, 1, 10, 2\*i^2, 0.5)|
+|Iterated Operator| avg |Average from sample function values|avg(i, 1, 10, 2\*i^2)|
+|Iterated Operator| vari |Bias-corrected variance from sample function values|vari(i, 1, 10, 2\*i^2)|
+|Iterated Operator| stdi |Bias-corrected standard deviation from sample function values|stdi(i, 1, 10, 2\*i^2)|
+as of 2016-02-28
