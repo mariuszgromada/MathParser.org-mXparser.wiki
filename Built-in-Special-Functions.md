@@ -13,5 +13,9 @@
 |Function (special)| ConPol |Continued polynomial|ConPol(x1,x2,x3,x4)|
 |Function (special)| gcd |Greatest common divisor|gcd(a,b,c,d,e)|
 |Function (special)| lcm |Least common multiple|lcm(a,b,c,d,e)|
+|Function (special)| mean |Average value|mean(a1,a2,...,an)|
+|Function (special)| var |Bias-corrected sample variance|var(a1,a2,...,an)|
+|Function (special)| std |Bias-corrected sample standard deviation|std(a1,a2,...,an)|
 
-as of 2015-12-30
+
+as of 2016-02-28
