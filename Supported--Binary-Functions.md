@@ -18,6 +18,9 @@
 |Function (binary)| EulerPol |EulerPol|EulerPol(m,x)|
 |Function (binary)| Harm |Harmonic number|Harm(x, n)|
 |Function (binary)| if |If function ( if(con, if_true, if_false) )|if(a>4, 2, sin(x))|
-
+|Function (binary)| chi |Characteristic function for x in (a,b)|chi(x, a, b)|
+|Function (binary)| CHi |Characteristic function for x in [a,b]|CHi(x, a, b)|
+|Function (binary)| Chi |Characteristic function for x in [a,b)|Chi(x, a, b)|
+|Function (binary)| cHi |Characteristic function for x in (a,b]|cHi(x, a, b)|
 
 as of 2015-12-30
