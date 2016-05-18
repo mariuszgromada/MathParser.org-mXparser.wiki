@@ -88,5 +88,9 @@
 |Function (unary)| Ei | Exponential integral function | Ei(x) | 
 |Function (unary)| li | Logarithmic integral function | li(x) |
 |Function (unary)| Li | Offset logarithmic integral function | Li(x) |
+|Function (unary)| erf | Gauss error function (non-elementary special function) | 2 + erf(x) |
+|Function (unary)| erfc | Gauss complementary error function (non-elementary special function) | 1 - erfc(x) |
+|Function (unary)| erfInv | Inverse Gauss error function (non-elementary special function) | erfInv(x) |
+|Function (unary)| erfcInv | Inverse Gauss complementary error function (non-elementary special function) | erfcInv(x) |
 
-as of 2016-01-17
+as of 2016-05-18
