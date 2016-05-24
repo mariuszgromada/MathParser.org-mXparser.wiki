@@ -13,7 +13,6 @@
 |Function (binary)| KDelta |Kronecker delta|KDelta(i,j)|
 |Function (binary)| EulerPol |EulerPol|EulerPol(m,x)|
 |Function (binary)| Harm |Harmonic number|Harm(x, n)|
-|Function (binary)| if |If function ( if(con, if_true, if_false) )|if(a>4, 2, sin(x))|
 |Function (binary)| rUni |Random variable - Uniform continuous distribution U(a,b)|rUni(a,b)|
 |Function (binary)| rUnid |Random variable - Uniform discrete distribution U{a,b}|rUnid(a,b)|
 |Function (binary)| round |Half-up rounding, usage examples: round(2.2, 0) = 2, round(2.6, 0) = 3, round(2.66,1) = 2.7|round(v,d)|
