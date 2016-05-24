@@ -92,5 +92,6 @@
 |Function (unary)| erfc | Gauss complementary error function (non-elementary special function) | 1 - erfc(x) |
 |Function (unary)| erfInv | Inverse Gauss error function (non-elementary special function) | erfInv(x) |
 |Function (unary)| erfcInv | Inverse Gauss complementary error function (non-elementary special function) | erfcInv(x) |
+|Function (unary)| ulp | Unit in The Last Place | ulp(x) |
 
-as of 2016-05-18
+as of 2016-05-24
