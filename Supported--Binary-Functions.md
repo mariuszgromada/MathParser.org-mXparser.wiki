@@ -1,7 +1,3 @@
-<script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','//www.google-analytics.com/analytics.js','ga');ga('create','UA-69006770-5','auto');ga('send','pageview');</script>
-<script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','//www.google-analytics.com/analytics.js','ga');ga('create','UA-69006770-6','auto');ga('send','pageview');</script>
-<script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','//www.google-analytics.com/analytics.js','ga');ga('create','UA-69006770-7','auto');ga('send','pageview');</script>
-<script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','//www.google-analytics.com/analytics.js','ga');ga('create','UA-69006770-8','auto');ga('send','pageview');</script>
 ![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-java-csharp.jpg)
 ## Built-in Binary Functions
 |Category|Key word|Description|Eample|
@@ -18,9 +14,9 @@
 |Function (binary)| EulerPol |EulerPol|EulerPol(m,x)|
 |Function (binary)| Harm |Harmonic number|Harm(x, n)|
 |Function (binary)| if |If function ( if(con, if_true, if_false) )|if(a>4, 2, sin(x))|
-|Function (binary)| chi |Characteristic function for x in (a,b)|chi(x, a, b)|
-|Function (binary)| CHi |Characteristic function for x in [a,b]|CHi(x, a, b)|
-|Function (binary)| Chi |Characteristic function for x in [a,b)|Chi(x, a, b)|
-|Function (binary)| cHi |Characteristic function for x in (a,b]|cHi(x, a, b)|
+|Function (binary)| rUni |Random variable - Uniform continuous distribution U(a,b)|rUni(a,b)|
+|Function (binary)| rUnid |Random variable - Uniform discrete distribution U{a,b}|rUnid(a,b)|
+|Function (binary)| round |Half-up rounding, usage examples: round(2.2, 0) = 2, round(2.6, 0) = 3, round(2.66,1) = 2.7|round(v,d)|
+|Function (binary)| rNor |Random variable - Normal distribution N(m,s) m - mean, s - stddev|rNor(m,s)|
 
-as of 2015-12-30
+as of 2015-15-24
