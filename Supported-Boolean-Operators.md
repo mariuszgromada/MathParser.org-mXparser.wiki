@@ -1,25 +1,25 @@
 ![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-java-csharp.jpg)
 ## Built-in Boolean Operators
-|Category|Key word|Description|Example|
-|---|---|---|---|
-|Bollean Operator| & |Logical conjunction (AND)|a&b|
-|Bollean Operator| && |Logical conjunction (AND)|a&&b|
-|Bollean Operator| /\ |Logical conjunction (AND)|a/\b|
-|Bollean Operator| ~& |NAND - Sheffer stroke|a~&b|
-|Bollean Operator| ~&& |NAND - Sheffer stroke|a~&&b|
-|Bollean Operator| ~/\ |NAND - Sheffer stroke|a~/\b|
-|Bollean Operator| \| |Logical disjunction (OR)|a\|b|
-|Bollean Operator| \|\| |Logical disjunction (OR)|a\|\|b|
-|Bollean Operator| \/ |Logical disjunction (OR)|a\/b|
-|Bollean Operator| ~\| |Logical NOR|a~\|b|
-|Bollean Operator| ~\|\| |Logical NOR|a~\|\|b|
-|Bollean Operator| ~\/ |Logical NOR|a~\/b|
-|Bollean Operator| (+) |Exclusive or (XOR)|a(+)b|
-|Bollean Operator| -> |Implication (IMP)|a->b|
-|Bollean Operator| <- |Converse implication (CIMP)|a<-b|
-|Bollean Operator| -/> |Material nonimplication (NIMP)|a-/>b|
-|Bollean Operator| </- |Converse nonimplication (CNIMP)|a</-b|
-|Bollean Operator| <-> |Logical biconditional (EQV)|a<->b|
-|Bollean Operator| ~ |Negation|~a|
+|Key word|Category|Description|Example|Since|
+|---|---|---|---|---|
+| & |Boolean Operator|Logical conjunction (AND)|p & q|1.0|
+| && |Boolean Operator|Logical conjunction (AND)|p && q|1.0|
+| /\\ |Boolean Operator|Logical conjunction (AND)|p /\\ q|1.0|
+| ~& |Boolean Operator|NAND - Sheffer stroke|p ~& q|1.0|
+| ~&& |Boolean Operator|NAND - Sheffer stroke|p ~&& q|1.0|
+| ~/\\ |Boolean Operator|NAND - Sheffer stroke|p ~/\\ q|1.0|
+| \| |Boolean Operator|Logical disjunction (OR)|p \| q|1.0|
+| \|\| |Boolean Operator|Logical disjunction (OR)|p \|\| q|1.0|
+| \\/ |Boolean Operator|Logical disjunction (OR)|p \\/ q|1.0|
+| ~\| |Boolean Operator|Logical NOR|p ~\| q|1.0|
+| ~\|\| |Boolean Operator|Logical NOR|p ~\|\| q|1.0|
+| ~\\/ |Boolean Operator|Logical NOR|p ~\\/ q|1.0|
+| (+) |Boolean Operator|Exclusive or (XOR)|p (+) q|1.0|
+| --> |Boolean Operator|Implication (IMP)|p --> q|1.0|
+| <-- |Boolean Operator|Converse implication (CIMP)|p <-- q|1.0|
+| -/> |Boolean Operator|Material nonimplication (NIMP)|p -/> q|1.0|
+| </- |Boolean Operator|Converse nonimplication (CNIMP)|p </- q|1.0|
+| <-> |Boolean Operator|Logical biconditional (EQV)|p <-> q|1.0|
+| ~ |Boolean Operator|Negation|~p|1.0|
 
-as of 2015-12-30
+as of 2017-03-5
