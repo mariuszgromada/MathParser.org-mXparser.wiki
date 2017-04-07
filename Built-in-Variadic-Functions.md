@@ -15,4 +15,5 @@
 | var |Variadic Function|Bias-corrected sample variance var(a1,a2,a3,...,an)|var(5,1,2,4)|2.4|
 | std |Variadic Function|Bias-corrected sample standard deviation std(a1,a2,a3,...,an)|std(5,1,2,4)|2.4|
 | rList |Variadic Function|Random number from given list of numbers rList(a1,a2,a3,...,an)|rList(5,1,2,4)|3.0|
+
 as of 2017-03-05
