@@ -44,5 +44,11 @@
     [Reflection.Assembly]::LoadFile("full\exact\path\to\mxparser.dll")
     [org.mariuszgromada.math.mxparser.regressiontesting.PerformanceTests]::Start()
 
+# mXparser - optional donation
+
+### If you found the software useful donation is something you might consider :-)
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QJYYH86583LEN)
+
 #### Enjoy!
 ##### Best regards - Mariusz Gromada
