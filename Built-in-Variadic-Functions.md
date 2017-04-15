@@ -17,3 +17,9 @@
 | rList |Variadic Function|Random number from given list of numbers rList(a1,a2,a3,...,an)|rList(5,1,2,4)|3.0|
 
 as of 2017-03-05
+
+# mXparser - optional donation
+
+### If you found the software useful donation is something you might consider :-)
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QJYYH86583LEN)
