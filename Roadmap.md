@@ -1,4 +1,5 @@
 1. Introducing **new form of the der(f(x), x)** operator - new form **der(f(x), x, x0)**. Currently to get the derivative at some point you need to set the value of the argument x.
+2. argmax / argmin + ensamble
 
 # mXparser - optional donation
 
