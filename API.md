@@ -1,4 +1,4 @@
-![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-java-csharp.jpg)
+![mXparser icon](http://mathparser.org/wp-content/uploads/2017/07/mxparser-logo.png)
 ### Please follow below link to access most up to date documentation
 
 ###[API documentation in JAVADOC](http://mathparser.org/api/)
