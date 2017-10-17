@@ -1,3 +1,5 @@
+![mXparser icon](http://mathparser.org/wp-content/uploads/2017/07/mxparser-logo.png)
+
 # Built-in tokens - complete list
 
 |Key word|Category|Description|Example|Since|
