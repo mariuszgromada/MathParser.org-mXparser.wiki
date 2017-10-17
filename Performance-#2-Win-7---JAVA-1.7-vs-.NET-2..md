@@ -1,4 +1,5 @@
-![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-high-speed.jpg)
+![mXparser icon](http://mathparser.org/wp-content/uploads/2017/07/mxparser-logo.png)
+
 ### mXparser performance tests - Windows 7 - JAVA 1.7 vs .NET 2.0
 
 * Windows 7 32 bit (laptop)
