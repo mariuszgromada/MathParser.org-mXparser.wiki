@@ -1,4 +1,5 @@
-![mXparser icon](http://mathparser.org/wp-content/uploads/2016/01/MathParser-org-mXparser-logo-high-speed.jpg)
+![mXparser icon](http://mathparser.org/wp-content/uploads/2017/07/mxparser-logo.png)
+
 ### mXparser performance tests - Raspberry PI 2 - JAVA 1.8 vs MONO 3.2.8
 
 * Raspberry PI 2 + Raspbian Jessie
