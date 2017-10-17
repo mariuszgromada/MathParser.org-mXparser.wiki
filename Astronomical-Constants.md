@@ -1,3 +1,4 @@
+![mXparser icon](http://mathparser.org/wp-content/uploads/2017/07/mxparser-logo.png)
 # mXparser - optional donation
 
 ### If you found the software useful donation is something you might consider :-)
