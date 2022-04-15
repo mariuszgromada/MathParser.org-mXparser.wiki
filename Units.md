@@ -1,8 +1,14 @@
-# mXparser - optional donation
+# Did you find mXparser useful? If yes:
+* please consider donation: **[DONATION](https://mathparser.org/donate/)**
+* or purchase the license via **[ORDER Page](https://mathparser.org/order-commercial-license/)** or **[INFIMA Online Store](https://payhip.com/INFIMA)**
 
-### If you found the software useful donation is something you might consider :-)
+[![INFIMA](http://mathparser.org/wp-content/uploads/2022/04/infima-logo.jpg)](https://payhip.com/INFIMA)
 
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QJYYH86583LEN)
+## Ratio, Fraction
+|Key word|Category|Description|Example|Since|
+|---|---|---|---|---|
+| [%] |Unit|\<Ratio, Fraction\> Percentage = 0.01|[%]|4.0|
+| [%%] |Unit|\<Ratio, Fraction\> Promil, Per mille = 0.001|[%%]|4.0|
 
 ## Units of length
 |Key word|Category|Description|Example|Since|
