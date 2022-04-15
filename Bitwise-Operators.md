@@ -1,17 +1,17 @@
-![mXparser icon](http://mathparser.org/wp-content/uploads/2017/07/mxparser-logo.png)
+# Did you find mXparser useful? If yes:
+* please consider donation: **[DONATION](https://mathparser.org/donate/)**
+* or purchase the license via **[ORDER Page](https://mathparser.org/order-commercial-license/)** or **[INFIMA Online Store](https://payhip.com/INFIMA)**
 
-# mXparser - optional donation
-
-### If you found the software useful donation is something you might consider :-)
-
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QJYYH86583LEN)
+[![INFIMA](http://mathparser.org/wp-content/uploads/2022/04/infima-logo.jpg)](https://payhip.com/INFIMA)
 
 ## Bitwise Operators
 |Key word|Category|Description|Example|Since|
 |---|---|---|---|---|
-| @~ |Bitwise Operator|Bitwise unary complement|@~10|4.0|
-| @& |Bitwise Operator|Bitwise AND|10 @& 2|4.0|
-| @^ |Bitwise Operator|Bitwise exclusive OR|10 @^ 2|4.0|
-| @\| |Bitwise Operator|Bitwise inclusive OR|10 @\| 2|4.0|
-| @<< |Bitwise Operator|Signed left shift|10 @<< 2|4.0|
-| @>> |Bitwise Operator|Signed right shift|10 @>> 2|4.0|
+| @~ |Bitwise Operator|Bitwise unary complement|@~a|4.0|
+| @& |Bitwise Operator|Bitwise AND|a @& b|4.0|
+| @^ |Bitwise Operator|Bitwise exclusive OR|a @^ b|4.0|
+| @\| |Bitwise Operator|Bitwise inclusive OR|a @\| b|4.0|
+| @<< |Bitwise Operator|Signed left shift|a @<< b|4.0|
+| @>> |Bitwise Operator|Signed right shift|a @>> b|4.0|
+
+as of 2022-04-15
