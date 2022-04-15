@@ -1,4 +1,8 @@
-![mXparser icon](http://mathparser.org/wp-content/uploads/2017/07/mxparser-logo.png)
+# Did you find mXparser useful? If yes:
+* please consider donation: **[DONATION](https://mathparser.org/donate/)**
+* or purchase the license via **[ORDER Page](https://mathparser.org/order-commercial-license/)** or **[INFIMA Online Store](https://payhip.com/INFIMA)**
+
+[![INFIMA](http://mathparser.org/wp-content/uploads/2022/04/infima-logo.jpg)](https://payhip.com/INFIMA)
 
 ### mXparser performance tests - Windows 10 - JDK 1.5 vs 1.6 vs 1.7 vs 1.8
 * Windows 10 64 bit (PC)
@@ -34,25 +38,3 @@
 | 18 |  Function f = new Function("f(x.y)=x+y") | 100 th | 1.6 th/s | 7.5 th/s | 8.0 th/s | 7.9 th/s |  Creating functions: Iteration: Function f = new Function("f(x,y)=x+y") |
 | 19 |  Expression e = new Expression("sin(2+(3*4)^2)/10") | 1 m | 5.9 m/s | 5.4 m/s | 13.7 m/s | 8.1 m/s |  Creating expressions: Iteration: Expression e = new Expression("sin(2+(3*4)^2)/10") |
 | 20 |  Expression e = new Expression("sin(2+(3*4)^2)/10") | 100 th | 0.3 th/s | 1.5 th/s | 1.6 th/s | 1.7 th/s |  Creating expressions + checking syntax: Iteration: Expression e = new Expression("sin(2+(3*4)^2)/10") |
-
-
-
-### You can run your own performance tests
-
-#### JAVA:
-
-    java -cp mxparser.jar org.mariuszgromada.math.mxparser.regressiontesting.PerformanceTests
-
-#### .NET - from the PowerShell
-
-    [Reflection.Assembly]::LoadFile("full\exact\path\to\mxparser.dll")
-    [org.mariuszgromada.math.mxparser.regressiontesting.PerformanceTests]::Start()
-
-# mXparser - optional donation
-
-### If you found the software useful donation is something you might consider :-)
-
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QJYYH86583LEN)
-
-#### Enjoy!
-##### Best regards - Mariusz Gromada
