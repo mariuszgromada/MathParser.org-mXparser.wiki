@@ -1,4 +1,9 @@
-![mXparser icon](http://mathparser.org/wp-content/uploads/2017/07/mxparser-logo.png)
+# Did you find mXparser useful? If yes:
+* please consider donation: **[DONATION](https://mathparser.org/donate/)**
+* or purchase the license via **[ORDER Page](https://mathparser.org/order-commercial-license/)** or **[INFIMA Online Store](https://payhip.com/INFIMA)**
+
+[![INFIMA](http://mathparser.org/wp-content/uploads/2022/04/infima-logo.jpg)](https://payhip.com/INFIMA)
+
 # mXparser - a super easy, rich and highly flexible mathematical expressions parser (Math Parser) library for JAVA, Android and C# .NET. 
 
 ## mXparser in nutshell
@@ -118,12 +123,3 @@
     e.checkSyntax();
     mXparser.consolePrintln(e.getErrorMessage());
     
-# mXparser - optional donation
-
-### If you found the software useful donation is something you might consider :-)
-
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QJYYH86583LEN)
-
-### Enjoy :-)
-
-### Best regards, Mariusz Gromada
