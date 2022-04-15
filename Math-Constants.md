@@ -54,5 +54,8 @@
 | [MRB] |Constant Value|MRB constant|[MRB]|1.0|
 | [li2] |Constant Value|li(2) - Logarithmic integral function at x=2|[li2]|2.3|
 | [EG] |Constant Value|Gompertz constant|[EG]|2.3|
+| [true] |Constant Value|Boolean True represented as double, [true] = 1|[true]|4.1|
+| [false] |Constant Value|Boolean False represented as double, [false] = 0|[false]|4.1|
+| [NaN] |Constant Value|Not-a-Number|[NaN]|4.1|
 
 as of 2022-04-15
